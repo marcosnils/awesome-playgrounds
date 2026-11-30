@@ -10,6 +10,7 @@ List of awesome playgrounds. Inspired by [@rauchg](https://twitter.com/rauchg/st
 [Dagger](https://play.dagger.io) - Develop your CI/CD pipelines as code and run them anywhere  
 [Docker](https://labs.play-with-docker.com/) - Run docker in the browser  
 [Expo](https://snack.expo.dev/) - Make an app, run it everywhere  
+[iLoveDevTool](https://www.ilovedevtool.com/en-US) - Free online playgrounds for Python, PHP, Java, C++ and Go with interactive stdin and multi-file projects, plus JSON/XML converters, formatters, diff and regex tools  
 [Jupyter Notebook](https://jupyter.org/try) - A Next-Generation Notebook Interface  
 [Kubernetes](https://labs.play-with-k8s.com/) - Run a kubernetes cluster in the browser    
 [Lightning CSS](https://lightningcss.dev/playground) - An extremely fast CSS parser, transformer, bundler, and minifier  
